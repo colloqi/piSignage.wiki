@@ -1,1 +1,1 @@
-Welcome to the piathome wiki!
+Welcome to the piSignage wiki!
