@@ -6,3 +6,7 @@ You can use open source video converter [Handbrake](http://handbrake.fr/) to con
 #### Q. How Do I replace pisignage bootup brand video with my own?
 Just upload your brand video in assets. The file name must be brand_intro.mp4. 
 Recommended video size is 1280x720.
+
+#### Q. Why is the TV auto on/off feature not working?
+Check your HDMI cable for 1.4 compliance. Buy a High Speed HDMI cable of any make.
+Belkin HDMI-M/M-2M-High Speed F3Y021bf2M (Black Gold) Data Cable works well in our setup.
