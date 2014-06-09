@@ -10,3 +10,7 @@ Recommended video size is 1280x720.
 #### Q. Why is the TV auto on/off feature not working?
 Check your HDMI cable for 1.4 compliance. Buy a High Speed HDMI cable of any make.
 Belkin HDMI-M/M-2M-High Speed F3Y021bf2M (Black Gold) Data Cable works well in our setup.
+
+#### Q. Why is the network not working?
+If you are powering your device from TV USB port, the power may not be sufficient to drive ethernet interface.
+Use separate power adopter and check your network settings.
