@@ -1,4 +1,4 @@
-# ![piSignage]([[http://www.averroes.in/ext-images/pisignage-logo.png]])
+# ![piSignage](http://www.averroes.in/ext-images/pisignage-logo.png)
 
 #Welcome to the piSignage wiki!
 ***
