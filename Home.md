@@ -1,4 +1,4 @@
-# Welcome to the piSignage wiki!
+# ![piSignage]([[http://ttk.averroes.in/ext-images/pisignage-logo.png]])Welcome to the piSignage wiki!
 ***
 
 ###For Details Visit Our Technical Specifications and FAQ wiki pages.
