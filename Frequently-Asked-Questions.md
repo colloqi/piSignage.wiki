@@ -27,7 +27,7 @@ iface eth0:1 inet static
 	address 192.168.167.166
 	netmask 255.255.255.0
 	gateway 192.168.167.1
-Configure your linux/windows network using GUI to following IP address
+Configure your linux/windows network using GUI to following IP address; make sure you do not have wifi enabled.
 address 192.168.167.167 netmask 255.255.255.0 gateway 192.168.167.1
 
 Now you can ping 192.168.167.166 from your pc. or open your browser with http://192.168.167.166:8000/ to manage your pisignage.
