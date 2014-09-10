@@ -1,4 +1,4 @@
-## ![piSignage](http://www.pisignage.com/lp/images/logos/pisignage.png) Welcome to piSignage wiki!
+## ![piSignage](http://www.pisignage.com/lp/images/social/bg.png) Welcome to piSignage wiki!
 ***
 
 ###For Details Visit Our Technical Specifications and FAQ wiki pages.
