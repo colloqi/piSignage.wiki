@@ -47,11 +47,11 @@ If pisignage version is greater than 1.0.4 , yes indeed you can.New released ver
 ####Q.Does your product come with any warranty?
  Please refer [Info](http://www.pisignage.com/lp/pricing.html)
 
-####Q. What Player ID?
+####Q. What is Player ID?
 It's a 16 digit number displayed in your welcome screen(ex : 0000-0000-7c45-9824) , Please note down this identifier in order to register your raspbery pi to our server.
 
 ####Q.How can i check network connection is established or NOT?
- Welcome screen will display network status. If network is down then reboot and check network connection
+ Welcome screen will display network status. If network is down check network connection then reboot 
 
 ####Q.If i have more than 20 raspbery pi boxes deployed around the my country can i control and check status about all those players?
 Yes if you have registered all your players at  our server (http://www.pisignage.com/lp/index.html) Then you can upload/delete new content , you can check player status , playlist being played. 
