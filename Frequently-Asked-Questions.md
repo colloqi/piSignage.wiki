@@ -31,3 +31,27 @@ Configure your linux/windows network using GUI to following IP address; make sur
 address 192.168.167.167 netmask 255.255.255.0 gateway 192.168.167.1
 
 Now you can ping 192.168.167.166 from your pc. or open your browser with http://192.168.167.166:8000/ to manage your pisignage.
+
+#### Q. Can i connect my Wifi dongle to piSignage?
+First connect ethernet and switch ON , Note down IP address displayed in Welcome screen , Open browser in your pc and enter IP address (ex:192.168.1.25:8000) in the address bar and press enter.
+Browser will open pisignage user interface page , Select **settings**   the select **advanced settings**  and enter network name(**ssid**) and password and press **save and reboot** button
+
+####Q. Is there any alternate software to burn image in Windows , Mac?
+Yes , 
+For Windows use  [Win32DiskImager](http://sourceforge.net/projects/win32diskimager/)
+For Mac use [Apple pi Baker](http://sourceforge.net/projects/win32diskimager/)
+
+####Q. Can i switch pisignage between 1080p and 720p ?
+If pisignage version is greater than 1.0.4 , yes indeed you can.New released versions also support Portrait Mode.
+
+####Q.Does your product come with any warranty?
+ Please refer [Info](http://www.pisignage.com/lp/pricing.html)
+
+####Q. What Player ID?
+It's a 16 digit number displayed in your welcome screen(ex : 0000-0000-7c45-9824) , Please note down this identifier in order to register your raspbery pi to our server.
+
+####Q.How can i check network connection is established or NOT?
+ Welcome screen will display network status. If network is down then reboot and check network connection
+
+####Q.If i have more than 20 raspbery pi boxes deployed around the my country can i control and check status about all those players?
+Yes if you have registered all your players at  our server (http://www.pisignage.com/lp/index.html) Then you can upload/delete new content , you can check player status , playlist being played. 
