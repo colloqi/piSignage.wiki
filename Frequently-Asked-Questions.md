@@ -19,6 +19,11 @@ Use separate power adopter and check your network settings.
 Select ethernet in DHCP mode. Remove ethernet cable. Connect android phone and enable tethering and 3G/WIFI on your phone.
 Traffic from pi should route through your phone now.
 
+#### Q. Why is my rebooting automatically once more on first install of piimage?
+To reduce the image download size. The image is created using minimal disk size.
+When it boots first time it resizes the partition to expand it use max capacity of sdcard.
+After resize it reboots again.
+
 #### Q. How do I connect RPI with standalone PC?
 connect PC ethernet port to Raspberry pi ethernet port using normal ethernet cable. No need of cross cable, since RPI Lan module is intelligent.
 
@@ -52,6 +57,7 @@ It's a 16 digit number displayed in your welcome screen(ex : 0000-0000-7c45-9824
 
 ####Q.How can i check network connection is established or NOT?
  Welcome screen will display network status. If network is down check network connection then reboot 
+ Alternatively connect usb cable and ctrl+alt+t to open terminal and use linux tools ifconfig, ping etc to check connectivity.
 
 ####Q.If i have more than 20 raspbery pi boxes deployed around the my country can i control and check status about all those players?
 Yes if you have registered all your players at  our server (http://www.pisignage.com/lp/index.html) Then you can upload/delete new content , you can check player status , playlist being played. 
