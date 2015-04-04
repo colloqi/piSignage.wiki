@@ -1,11 +1,14 @@
 #### Q. What is the image/video size required to utilize the fullscreen?
 By default we are using screen size of 1280x720. 
 Upload images and videos of 1280x720 to take advantage of Full Screen.
+If you are using pisignage.com cloud server to upload any format videos. The videos are converted in h264.mp4 format automatically. 
 You can use open source video converter [Handbrake](http://handbrake.fr/) to convert your videos.
 
 #### Q. How Do I replace pisignage bootup brand video with my own?
 Just upload your brand video in assets. The file name must be brand_intro.mp4. 
 Recommended video size is 1280x720.
+#### Q. How do I get rid of "Powered by PiSignage" ticker?
+Get in touch with us to buy one time license. 
 
 #### Q. Why is the TV auto on/off feature not working?
 Check your HDMI cable for 1.4 compliance. Buy a High Speed HDMI cable of any make.
@@ -27,15 +30,12 @@ After resize it reboots again.
 #### Q. How do I connect RPI with standalone PC?
 connect PC ethernet port to Raspberry pi ethernet port using normal ethernet cable. No need of cross cable, since RPI Lan module is intelligent.
 
-We have following IP alias on ethernet
-iface eth0:1 inet static
-	address 192.168.167.166
-	netmask 255.255.255.0
-	gateway 192.168.167.1
 Configure your linux/windows network using GUI to following IP address; make sure you do not have wifi enabled.
-address 192.168.167.167 netmask 255.255.255.0 gateway 192.168.167.1
+example: address 192.168.167.167 netmask 255.255.255.0 gateway 192.168.167.1
 
-Now you can ping 192.168.167.166 from your pc. or open your browser with http://192.168.167.166:8000/ to manage your pisignage.
+Connect USB keyboard to pi and press "F6" to configure network on Pi-Player. And open your browser url http://your-pi-address:8000/ to manage your PiSignage.
+Alternatively you can use our [chrome app](https://chrome.google.com/webstore/detail/pisignage-discovery-remot/fngfhanhnojhlclbokgllbejdhnajedo) or [smartphone app](https://play.google.com/store/apps/details?id=com.ariemtech.pisignage)
+
 
 #### Q. Can i connect my Wifi dongle to piSignage?
 First connect ethernet and switch ON , Note down IP address displayed in Welcome screen , Open browser in your pc and enter IP address (ex:192.168.1.25:8000) in the address bar and press enter.
