@@ -1,9 +1,9 @@
 ### Pisignage Hardware requirements.
 
-##### Buy Raspberry Pi- Model B
+##### Buy Raspberry Pi- Model B/B+/pi2
 You can order it from [Element14](http://www.newark.com/raspberry-pi/raspbrry-modb-512m/model-b-assembled-board-only/dp/43W5302?MER=PPSO_N_C_EverywhereElse_None#ProductAccessories), they ship internationally.  The Element14 Part No is:[43W5302](http://www.newark.com/raspberry-pi/raspbrry-modb-512m/model-b-assembled-board-only/dp/43W5302?MER=PPSO_N_C_EverywhereElse_None)
 
-** you can use Model B+ too.
+** Alternatively use Model B+ or pi2 with more advantages.
 
 ######Manufacturer Part No is: RASPBRRY-MODB-512M
 
