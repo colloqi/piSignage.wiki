@@ -1,1 +1,1 @@
-Ariem Technologies Pvt Ltd
+Colloqi Consulting (OPC) Private Limited
