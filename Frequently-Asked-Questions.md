@@ -3,7 +3,7 @@
 
 
 
-#### Q. What is the image/video size required to utilize the fullscreen?
+~~#### Q. What is the image/video size required to utilize the fullscreen?
 By default we are using screen size of 1280x720. 
 Upload images and videos of 1280x720 to take advantage of Full Screen.
 If you are using pisignage.com cloud server to upload any format videos. The videos are converted in h264.mp4 format automatically. 
@@ -65,4 +65,4 @@ It's a 16 digit number displayed in your welcome screen(ex : 0000-0000-7c45-9824
  Alternatively connect usb cable and ctrl+alt+t to open terminal and use linux tools ifconfig, ping etc to check connectivity.
 
 ####Q.If i have more than 20 raspbery pi boxes deployed around the my country can i control and check status about all those players?
-Yes if you have registered all your players at  our server (http://www.pisignage.com/lp/index.html) Then you can upload/delete new content , you can check player status , playlist being played. 
+Yes if you have registered all your players at  our server (http://www.pisignage.com/lp/index.html) Then you can upload/delete new content , you can check player status , playlist being played. ~~
