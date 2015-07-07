@@ -1,3 +1,8 @@
+##Outdate, please refer to [FAQ](http://pisignage.com/lp/faq)
+
+
+
+
 #### Q. What is the image/video size required to utilize the fullscreen?
 By default we are using screen size of 1280x720. 
 Upload images and videos of 1280x720 to take advantage of Full Screen.
