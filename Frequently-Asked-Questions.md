@@ -1,4 +1,4 @@
-##Outdate, please refer to [FAQ](http://pisignage.com/lp/faq)
+##[Outdated, please refer to website FAQ](http://pisignage.com/lp/faq)
 
 
 
