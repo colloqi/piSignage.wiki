@@ -3,7 +3,7 @@
 
 
 
-~~#### Q. What is the image/video size required to utilize the fullscreen?
+~~ #### Q. What is the image/video size required to utilize the fullscreen?
 By default we are using screen size of 1280x720. 
 Upload images and videos of 1280x720 to take advantage of Full Screen.
 If you are using pisignage.com cloud server to upload any format videos. The videos are converted in h264.mp4 format automatically. 
