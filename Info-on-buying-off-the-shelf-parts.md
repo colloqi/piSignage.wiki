@@ -15,21 +15,16 @@ Element14 also carries [power adopter](http://www.newark.com/adafruit-industries
 ##### Buy High Speed HDMI 1.4 cable
 We are locally sourcing it. You can buy it from Amazon Online Store. Search for "high speed hdmi cable"
 
-##### SD card
-1. Buy class-10 sdcard of minimum 8GB size.
-2. You can use class-10 micro sdcard and low profile adopter. Advantage is that, it does not protrude out of box. 
-   Low Profile Adafruit Part no from Element14 is: [44W3512](http://www.newark.com/adafruit-industries/966/low-profile-microsd-card-adapter/dp/44W3512?MER=PPSO_N_C_EverywhereElse_None)
-
-######Manufacturer Part No: 966
+##### micro-SD card
+Minimum 8GB class 10 micro-SD card from reputed vendors is preferred.
 
 ##### Pi Enclosure.
 There are many choice. Google them.
-We use one from Element14: Part No is: [07W8934](http://www.newark.com/multicomp/mc-rp001-blk/enclosure-raspberry-pi-black/dp/07W8934?MER=ACC_N_L5_SemiconductorsToolsAndAccessories_None)
-######Manufacturer Part No MC-RP001-BLK
 
 ##### Ethernet Cable
 
 ##### TV
- Only Latest TV support CEC feature on HDMI. 
+ Only Latest TVs support CEC feature on HDMI. 
  TV auto on/off feature is based on CEC functionality.
- You Can test this feature using our setup. For more info email us on pisignage@ariemtech.com
+ 
+***For more info email us on info@pisignage.com***
