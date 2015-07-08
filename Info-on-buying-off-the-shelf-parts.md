@@ -1,19 +1,16 @@
 ### Pisignage Hardware requirements.
 
-##### Buy Raspberry Pi- Model B/B+/pi2
-You can order it from [Element14](http://www.newark.com/raspberry-pi/raspbrry-modb-512m/model-b-assembled-board-only/dp/43W5302?MER=PPSO_N_C_EverywhereElse_None#ProductAccessories), they ship internationally.  The Element14 Part No is:[43W5302](http://www.newark.com/raspberry-pi/raspbrry-modb-512m/model-b-assembled-board-only/dp/43W5302?MER=PPSO_N_C_EverywhereElse_None)
+##### Buy Raspberry Pi 2 Model B(Earlier model B+ or B should also work)
+Details are available at https://www.raspberrypi.org/products/raspberry-pi-2-model-b/
 
-** Alternatively use Model B+ or pi2 with more advantages.
-
-######Manufacturer Part No is: RASPBRRY-MODB-512M
+http://uk.rs-online.com/web/generalDisplay.html?id=raspberrypi
+http://www.element14.com/community/community/raspberry-pi
+and is available from other online stores as well(like Amazon)
 
 ##### Power Supply.
-1A micro usb mobile charger used by Nokia, Samsung android phones is sufficient to supply the needed power.
-Currently we are using NOkia AC20 Power adopter.
-Element14 also carries [power adopter](http://www.newark.com/adafruit-industries/501/usb-port-power-supply-ac-adapter/dp/44W4932) for Raspberry pi. Select it based on your country's power connector requirements.
+Standard USB power supply capable of supplying 1A or more. If power supply is not capable of supplying the needed current, Pi may not work reliably/reboot
 
 ##### Buy High Speed HDMI 1.4 cable
-We are locally sourcing it. You can buy it from Amazon Online Store. Search for "high speed hdmi cable"
 
 ##### micro-SD card
 Minimum 8GB class 10 micro-SD card from reputed vendors is preferred.
