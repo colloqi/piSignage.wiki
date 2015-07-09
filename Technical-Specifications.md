@@ -40,6 +40,26 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Overscan adjustment for TV
 * Landscape and Portrait mode along with 1080p or 720p support for both Browser and Video
 * CPU id based Registration and Monitoring
+
+##Server Software
+* Based on MEAN(mongodb, node.js, Express.js, AngularJS) stack
+* Open Source server version is available at [git hub](https://github.com/ariemtech/pisignage-server)
+* Hosted service is available at pisignage.com (free hosting upto 3 players)
+* Register players using CPU id or auto detection in local server mode
+* Arrange players in Groups for easy deployment
+* Status panel to monitor current status, last reported, last synced, software update and other parameters
+* Issue debug shell commands to individual player
+
+###User Management(Available only with hosted service)
+* Self signup with username selection which is also installation name
+* One installation per user with free 3 player licenses
+* Add collaborators (group-wise access is planned), Change password for content access, Delete players
+ 
+###Reports(Available only with hosted service) 
+* Map-reduce of various stats to show at user level (player stats, connectivity, playlist stats)
+* Drill down to individual player or items to access detailed stats 
+* Log messages for the events
+* Screenshots (planned feature) 
  
 ### Asset Management 
 * Create assets by uploading files from smartphone or Browser 
@@ -58,31 +78,16 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Default playlist is played when there are no other playlists to play 
 * Playlists have start and end dates (optional they can have time of the day limits also) 
 
-####Reports 
-* Play Statistics  
-* TV on/off/change channel log 
-* Log messages for the events (Sync, Last seen by the server) 
-* Upload details
-* (Optional) Screenshots 
 
-####Server Software 
+
 #####Group  and Playlist Management 
 * Create groups so that Players can be assigned to one of the groups 
 * Multiple Players are associated to a group 
 * Playlists are associated to a group 
 * Depending on the Playlist all the players in the group are synced with the new content         
 
-##### Admin Panel 
-* Real-time status of TV, Player and content synchronisation 
-* Reports and Logs for playlists 
-* Central control of Player settings 
-
-##### Customisation of Server Software to suit Enterprise needs 
-* Server software is based on MEAN stack(node.js, mongodb, ExpressJS, AngularJS) 
-* Socket.io(Websocket) based two-way communication between server and players 
 
 ***
-
 
 
 
