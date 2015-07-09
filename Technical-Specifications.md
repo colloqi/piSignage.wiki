@@ -18,11 +18,13 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * http Streams which are supported by [livestreamer for pi](http://docs.livestreamer.io/)
 * rtsp Streams(for e.g. from IP camera)
 * web links (with no flash content, heavy JavaScript sites may be sluggish due to CPU limitations) 
+* Ticker for messages and RSS feed 
 
 ##Player Software
 * OS - Built on top of standard Raspbian OS (configuration and few boot scripts modified during installation)
 * Framework - node.js, server listening on port 8000
 * Server real-time communications - Web-socket
+* Display - webkit
 * File Downloads - wget
 * OS plus Software Size - Upto 3GB needed for OS
 * Image size - 1.1GB Compressed
@@ -32,7 +34,12 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Support for Boot time video play
 * Network and Server configuration support with USB keyboard(F6 or Ctrl-n for setup, Ctrl-T for terminal)
 * Software needs License file to run, otherwise a standard Ticker message is displayed
-* 
+* Admin interface at <IP address>:8000 (default credentials pi & pi)
+* Storing and uploading of hourly log of player activity, TV on and connectivity
+* Event reporting to server and detailed debug log stored locally
+* Overscan adjustment for TV
+* Landscape and Portrait mode along with 1080p or 720p support for both Browser and Video
+* CPU id based Registration and Monitoring
  
 ### Asset Management 
 * Create assets by uploading files from smartphone or Browser 
