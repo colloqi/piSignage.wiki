@@ -91,7 +91,18 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Assign advertisement playlists if needed
 * Select Display mode (landscape/portrait, 1080p/720p)
 * Deploy to the groups
-* Status of download shown under player tab        
+* Status of download shown under player tab  
+
+###F. piSignage Discovery and Remote App for Android an Chrome
+* Discover piSignage players in Local network
+* Browse Files and Playlists in the Player
+* Play, Pause and Stop a file or playlist
+* Manage the player
+
+###G. piSignage for Chrome
+* piSignage player for Chrome 
+* Subset of piSignage Player, currently only for demo purposes
+* Work in Progress to make it a full pledged player       
 
 
 ***
