@@ -1,4 +1,4 @@
-##Hardware Specifications(refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) for more details)
+##Hardware Specifications
 * (Pi 2 only)CPU - 900MHz quad-core ARM Cortex-A7 CPU with VideoCore IV 3D graphics core 
 * (Pi 2 only)Memory - 1GB
 * HDMI output with TV on/off and force HDMI source controls (optional RCA output available)
@@ -6,7 +6,9 @@
 * Standard 5V USB power supply (min 0.75A, 2A recommended)
 * Minimum 8GB Class 10 micro SD card(both Software and Content are stored here)
 * Connectivity - Ethernet, Pi compatible USB Wifi adapter and USB tethering support
-* IP Address - Default DHCP client, can be changed to Static Mode  
+* IP Address - Default DHCP client, can be changed to Static Mode 
+
+Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) for more details 
 
 ##Supported Content formats  
 * Video - MP4/H.264 video full HD(1080p) or 720p format (server converts other formats to MP4/H.264 format)  
