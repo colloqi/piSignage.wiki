@@ -88,8 +88,11 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 
 ###D. Deploying to Groups
 * Assign 1 or more playlists to a Group
-* Schedule playlists for playing for a duration or particular time of Day
-*         
+* Schedule playlists for playing for a duration(date range) or particular time of Day(only time and no date)
+* Assign advertisement playlists if needed
+* Select Display mode (landscape/portrait, 1080p/720p)
+* Deploy to the groups
+* Status of download shown under player tab        
 
 
 ***
