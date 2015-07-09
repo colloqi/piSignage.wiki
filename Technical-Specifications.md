@@ -29,6 +29,10 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Auto restart on crash, Software upgrade and License download from Server, Debug command console at server
 * Previous Image fallback in case of Software upgrade failure
 * File System Check and Repair on every boot
+* Support for Boot time video play
+* Network and Server configuration support with USB keyboard(F6 or Ctrl-n for setup, Ctrl-T for terminal)
+* Software needs License file to run, otherwise a standard Ticker message is displayed
+* 
  
 ### Asset Management 
 * Create assets by uploading files from smartphone or Browser 
