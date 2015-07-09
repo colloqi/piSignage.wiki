@@ -19,10 +19,18 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * rtsp Streams(for e.g. from IP camera)
 * web links (with no flash content, heavy JavaScript sites may be sluggish due to CPU limitations) 
 
-
+##Player Software
+* OS - Built on top of standard Raspbian OS (configuration and few boot scripts modified during installation)
+* Framework - node.js, server listening on port 8000
+* Server real-time communications - Web-socket
+* File Downloads - wget
+* OS plus Software Size - Upto 3GB needed for OS
+* Image size - 1.1GB Compressed
+* Auto restart on crash, Software upgrade and License download from Server, Debug command console at server
+* Previous Image fallback in case of Software upgrade failure
+* File System Check and Repair on every boot
  
-####Player Software 
-##### Asset Management 
+### Asset Management 
 * Create assets by uploading files from smartphone or Browser 
 * Create notices using provided HTML templates and images 
 * Rename or delete the asset files 
