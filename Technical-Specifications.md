@@ -93,7 +93,7 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Deploy to the groups
 * Status of download shown under player tab  
 
-###F. piSignage Discovery and Remote App for Android an Chrome
+###F. piSignage Discovery and Remote App (Android/Chrome)
 * Discover piSignage players in Local network
 * Browse Files and Playlists in the Player
 * Play, Pause and Stop a file or playlist
