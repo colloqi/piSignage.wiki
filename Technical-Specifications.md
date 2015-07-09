@@ -1,4 +1,5 @@
-##Hardware Specifications
+##1.Specifications 
+###A. Hardware Specifications
 * (Pi 2 only)CPU - 900MHz quad-core ARM Cortex-A7 CPU with VideoCore IV 3D graphics core 
 * (Pi 2 only)Memory - 1GB
 * HDMI output with TV on/off and force HDMI source controls (optional RCA output available)
@@ -10,7 +11,7 @@
 
 Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) for more details 
 
-##Supported Content Formats  
+###B. Supported Content Formats  
 * Video - MP4/H.264 video full HD(1080p) or 720p format (server converts other formats to MP4/H.264 format)  
 * Image - JPG/PNG/GIF, Images beyond zone resolution are made to fit maintaining aspect ratio
 * HTML5 - upload single file with .html extension or full repository with .repo extension(index.html in root directory as the entry point)
@@ -20,7 +21,7 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * web links (with no flash content, heavy JavaScript sites may be sluggish due to CPU limitations) 
 * Ticker for messages and RSS feed 
 
-##Player Software
+###C. Player Software
 * OS - Built on top of standard Raspbian OS (configuration and few boot scripts modified during installation)
 * Framework - node.js, server listening on port 8000
 * Server real-time communications - Web-socket
@@ -41,7 +42,7 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Landscape and Portrait mode along with 1080p or 720p support for both Browser and Video
 * CPU id based Registration and Monitoring
 
-##Server Software
+###D. Server Software
 * Based on MEAN(mongodb, node.js, Express.js, AngularJS) stack
 * Open Source server version is available at [git hub](https://github.com/ariemtech/pisignage-server)
 * Hosted service is available at pisignage.com (free hosting upto 3 players)
@@ -50,12 +51,12 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Status panel to monitor current status, last reported, last synced, software update and other parameters
 * Issue debug shell commands to individual player
 
-####User Management(Available only with hosted service)
+####i. User Management(Available only with hosted service)
 * Self signup with username selection which is also installation name
 * One installation per user with free 3 player licenses
 * Add collaborators (group-wise access is planned), Change password for content access, Delete players
 
-####Reports(Available only with hosted service) 
+####ii. Reports(Available only with hosted service) 
 * Map-reduce of various stats to show at user level (player stats, connectivity, playlist stats)
 * Drill down to individual player or items to access detailed stats 
 * Log messages for the events
