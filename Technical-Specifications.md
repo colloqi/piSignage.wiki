@@ -1,6 +1,6 @@
 ###A.Hardware
-* (Pi 2 only)CPU - 900MHz quad-core ARM Cortex-A7 CPU with VideoCore IV 3D graphics core 
-* (Pi 2 only)Memory - 1GB
+* Pi 2 CPU - 900MHz quad-core ARM Cortex-A7 CPU with VideoCore IV 3D graphics core 
+* Pi 2 Memory - 1GB
 * HDMI output with TV on/off and force HDMI source controls (optional RCA output available)
 * Audio - Both on HDMI and 3.5mm Audio Jack
 * Standard 5V USB power supply (min 0.75A, 2A recommended)
