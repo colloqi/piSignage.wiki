@@ -1,11 +1,23 @@
-####Raspberry Pi based Digital Signage Player 
-* Plays 720p (1280 × 720) HD video, JPG/PNG/GIF image formats, HTML files (no flash formats supported)  
-* HDMI output with TV on/off and force HDMI source controls (optional RCA output available) 
-* Power input from a standard USB power source (approx. 0.75A) 
-* Software and Content stored in external SD card (class 10 device preferred, min 4GB)  
-* Connectivity  
-* USB cable connect to smartphones and laptops for configuration/upload of content (fixed IP address,USB tethering support needed in the mobile)  
-* LAN connectivity either via Ethernet cable or (additional ) USB wi-fi adapter (DHCP based IP address)
+##Hardware Specifications(refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) for more details)
+* (Pi 2 only)CPU - 900MHz quad-core ARM Cortex-A7 CPU with VideoCore IV 3D graphics core 
+* (Pi 2 only)Memory - 1GB
+* HDMI output with TV on/off and force HDMI source controls (optional RCA output available)
+* Audio - Both on HDMI and 3.5mm Audio Jack
+* Standard 5V USB power supply (min 0.75A, 2A recommended)
+* Minimum 8GB Class 10 micro SD card(both Software and Content are stored here)
+* Connectivity - Ethernet, Pi compatible USB Wifi adapter and USB tethering support
+* IP Address - Default DHCP client, can be changed to Static Mode  
+
+##Supported Content formats  
+* Video - MP4/H.264 video full HD(1080p) or 720p format (server converts other formats to MP4/H.264 format)  
+* Image - JPG/PNG/GIF, Images beyond zone resolution are made to fit maintaining aspect ratio
+* HTML5 - upload single file with .html extension or full repository with .repo extension(index.html in root directory as the entry point)
+* Google Calendar Support
+* http Streams which are supported by [livestreamer for pi](http://docs.livestreamer.io/)
+* rtsp Streams(for e.g. from IP camera)
+* web links (with no flash content, heavy JavaScript sites may be sluggish due to CPU limitations) 
+
+
  
 ####Player Software 
 ##### Asset Management 
