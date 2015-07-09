@@ -10,7 +10,7 @@
 
 Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) for more details 
 
-##Supported Content formats  
+##Supported Content Formats  
 * Video - MP4/H.264 video full HD(1080p) or 720p format (server converts other formats to MP4/H.264 format)  
 * Image - JPG/PNG/GIF, Images beyond zone resolution are made to fit maintaining aspect ratio
 * HTML5 - upload single file with .html extension or full repository with .repo extension(index.html in root directory as the entry point)
@@ -57,12 +57,6 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Simple start and stop operations along with optional TV on/off feature 
 * Default playlist is played when there are no other playlists to play 
 * Playlists have start and end dates (optional they can have time of the day limits also) 
-
-####Settings 
-* Set the name of the player for central management 
-* TV settings adjustment for full screen utilisation
-* Player configuration parameters 
-* Software features enable control 
 
 ####Reports 
 * Play Statistics  
