@@ -1,5 +1,4 @@
-##1.Specifications 
-###A.Hardware Specifications
+###A.Hardware
 * (Pi 2 only)CPU - 900MHz quad-core ARM Cortex-A7 CPU with VideoCore IV 3D graphics core 
 * (Pi 2 only)Memory - 1GB
 * HDMI output with TV on/off and force HDMI source controls (optional RCA output available)
@@ -64,19 +63,19 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Log messages for the events
 * Screenshots (planned feature) 
  
-##2.Operations
-###A. Organise Players
+###E.Operations
+####i. Organise Players
 * Register Players using the CPU id at pisignage.com (in case of local server they are reported automatically)
 * Players under a group have the same playlist playing all the time and have a single Deploy command
 * Organise players under groups
 
-###B. Upload and Manage Assets
+####ii. Upload and Manage Assets
 * Upload files or Create links or Calendar 
 * Rename or delete the asset files 
 * Assign Categories for filtering purposes
 * Watch the asset wherever possible
 
-###C. Playlist Management 
+####iii. Playlist Management 
 * First create a playlist
 * Select files for the playlist with duration for non-video assets(video is played to completion)
 * Simple drag and rearrange for order of play  
@@ -86,7 +85,7 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * In case of multi-zone layouts, add files for other zones, if no file is specified for a zone, the previous content will continue to play
 * Save the changes
 
-###D. Deploying to Groups
+####iv. Deploying to Groups
 * Assign 1 or more playlists to a Group
 * Schedule playlists for playing for a duration(date range) or particular time of Day(only time and no date)
 * Assign advertisement playlists if needed
