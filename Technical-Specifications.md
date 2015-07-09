@@ -49,11 +49,13 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Arrange players in Groups for easy deployment
 * Status panel to monitor current status, last reported, last synced, software update and other parameters
 * Issue debug shell commands to individual player
+
 ####User Management(Available only with hosted service)
 * Self signup with username selection which is also installation name
 * One installation per user with free 3 player licenses
 * Add collaborators (group-wise access is planned), Change password for content access, Delete players
- ####Reports(Available only with hosted service) 
+
+####Reports(Available only with hosted service) 
 * Map-reduce of various stats to show at user level (player stats, connectivity, playlist stats)
 * Drill down to individual player or items to access detailed stats 
 * Log messages for the events
