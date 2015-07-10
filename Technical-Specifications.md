@@ -1,4 +1,4 @@
-###A.Hardware
+###A.Hardware<a name="hardware"></a>
 * Pi 2 CPU - 900MHz quad-core ARM Cortex-A7 CPU with VideoCore IV 3D graphics core 
 * Pi 2 Memory - 1GB
 * HDMI output with TV on/off and force HDMI source controls (optional RCA output available)
@@ -10,7 +10,7 @@
 
 Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) for more details 
 
-###B.Supported Content Formats  
+###B.Supported Content Formats<a name="content"></a>  
 * Video - MP4/H.264 video full HD(1080p) or 720p format (server converts other formats to MP4/H.264 format)  
 * Image - JPG/PNG/GIF, Images beyond zone resolution are made to fit maintaining aspect ratio
 * HTML5 - upload single file with .html extension or full repository with .repo extension(index.html in root directory as the entry point)
@@ -20,7 +20,7 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * web links (with no flash content, heavy JavaScript sites may be sluggish due to CPU limitations) 
 * Ticker for messages and RSS feed 
 
-###C.Player Software
+###C.Player Software<a name="player"></a>
 * OS - Built on top of standard Raspbian OS (configuration and few boot scripts modified during installation)
 * Framework - node.js, server listening on port 8000
 * Server real-time communications - Web-socket
@@ -41,7 +41,7 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Landscape and Portrait mode along with 1080p or 720p support for both Browser and Video
 * CPU id based Registration and Monitoring
 
-###D.Server Software
+###D.Server Software<a name="server"></a>
 * Based on MEAN(mongodb, node.js, Express.js, AngularJS) stack
 * Open Source server version is available at [git hub](https://github.com/ariemtech/pisignage-server)
 * Hosted service is available at pisignage.com (free hosting upto 3 players)
@@ -93,18 +93,17 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Deploy to the groups
 * Status of download shown under player tab  
 
-###F. piSignage Discovery and Remote App (Android/Chrome)
+###F. piSignage Discovery and Remote App (Android/Chrome)<a name="remoteapp"></a>
 * Discover piSignage players in Local network
 * Browse Files and Playlists in the Player
 * Play, Pause and Stop a file or playlist
 * Manage the player
 
-###G. piSignage for Chrome
+###G. piSignage for Chrome<a name="chromeplayer"></a>
 * piSignage player for Chrome 
 * Subset of piSignage Player, currently only for demo purposes
 * Work in Progress to make it a full pledged player       
 
 
 ***
-
 
