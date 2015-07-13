@@ -16,6 +16,7 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Video - MP4/H.264 video full HD(1080p) or 720p format (server converts other formats to MP4/H.264 format)  
 * Image - JPG/PNG/GIF, Images beyond zone resolution are made to fit maintaining aspect ratio
 * HTML5 - upload single file with .html extension or full repository with .repo extension(index.html in root directory as the entry point)
+* Multiple Layout Support in Landscape or Portrait Mode ([See details](https://s3.amazonaws.com/pisignage/assets/layout+dimensions.png))
 * Google Calendar Support
 * http Streams which are supported by [livestreamer for pi](http://docs.livestreamer.io/)
 * rtsp Streams(for e.g. from IP camera)
@@ -112,4 +113,3 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 
 
 ***
-
