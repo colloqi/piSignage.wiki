@@ -1,5 +1,5 @@
 <a name="hardware"></a>
-###A.Hardware
+### A.Hardware
 * Pi 2 CPU - 900MHz quad-core ARM Cortex-A7 CPU with VideoCore IV 3D graphics core 
 * Pi 2 Memory - 1GB
 * HDMI output with TV on/off and force HDMI source controls (optional RCA output available)
@@ -12,7 +12,7 @@
 Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) for more details 
 
 <a name="content"></a>  
-###B.Supported Content Formats
+### B.Supported Content Formats
 * Video - MP4/H.264 video full HD(1080p) or 720p format (server converts other formats to MP4/H.264 format)  
 * Image - JPG/PNG/GIF, Images beyond zone resolution are made to fit maintaining aspect ratio
 * HTML5 - upload single file with .html extension or full repository with .zip/bz2/gz extension(index.html in root directory as the entry point)
@@ -26,7 +26,7 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Ticker for messages and RSS feed 
 
 <a name="player"></a>
-###C.Player Software
+### C.Player Software
 * OS - Built on top of standard Raspbian OS (configuration and few boot scripts modified during installation)
 * Framework - node.js, server listening on port 8000
 * Server real-time communications - Web-socket
@@ -51,7 +51,7 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Configurable TimeZone for the player
 
 <a name="server"></a>
-###D.Server Software
+### D.Server Software
 * Based on MEAN(mongodb, node.js, Express.js, AngularJS) stack
 * Open Source server version is available at [git hub](https://github.com/ariemtech/pisignage-server)
 * Hosted service is available at pisignage.com (free hosting upto 3 players)
@@ -73,19 +73,19 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Log messages for the events
 * Screenshots (planned feature) 
  
-###E.Operations
-####i. Organise Players
+### E.Operations
+#### i. Organise Players
 * Register Players using the CPU id at pisignage.com (in case of local server they are reported automatically)
 * Players under a group have the same playlist playing all the time and have a single Deploy command
 * Organise players under groups
 
-####ii. Upload and Manage Assets
+#### ii. Upload and Manage Assets
 * Upload files or Create links or Calendar 
 * Rename or delete the asset files 
 * Assign Categories for filtering purposes
 * Watch the asset wherever possible
 
-####iii. Playlist Management 
+#### iii. Playlist Management 
 * First create a playlist
 * Select files for the playlist with duration for non-video assets(video is played to completion)
 * Simple drag and rearrange for order of play  
@@ -95,7 +95,7 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * In case of multi-zone layouts, add files for other zones, if no file is specified for a zone, the previous content will continue to play
 * Save the changes
 
-####iv. Deploying to Groups
+#### iv. Deploying to Groups
 * Assign 1 or more playlists to a Group
 * Schedule playlists for playing for a duration(date range) or particular time of Day(only time and no date)
 * Assign advertisement playlists if needed
@@ -104,14 +104,14 @@ Refer to [Raspberry Pi site](https://www.raspberrypi.org/products/raspberry-pi-2
 * Status of download shown under player tab  
 
 <a name="remoteapp"></a>
-###F. piSignage Discovery and Remote App (Android/Chrome)
+### F. piSignage Discovery and Remote App (Android/Chrome)
 * Discover piSignage players in Local network
 * Browse Files and Playlists in the Player
 * Play, Pause and Stop a file or playlist
 * Manage the player
 
 <a name="chromeplayer"></a>
-###G. piSignage for Chrome
+### G. piSignage for Chrome
 * piSignage player for Chrome 
 * Subset of piSignage Player, currently only for demo purposes
 * Work in Progress to make it a full pledged player       
