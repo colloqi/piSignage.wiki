@@ -1,3 +1,5 @@
+## Things have changed for better, please refer [pisignage web site}(https://www.pisignage.com/homepage/documentation.html) for latest.
+
 <a name="hardware"></a>
 ### A.Hardware
 * Pi 2 CPU - 900MHz quad-core ARM Cortex-A7 CPU with VideoCore IV 3D graphics core 
